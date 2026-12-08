@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Learning+to+build+things+that+matter.;Exploring+software%2C+AI%2C+and+automation.;Interested+in+clean+energy+%26+technology." alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=EF4444&center=true&vCenter=true&width=700&lines=Learning+to+build+things+that+matter.;Exploring+software%2C+AI%2C+and+automation.;Interested+in+clean+energy+%26+technology." alt="Typing animation" />
 </a>
 
 I’m a student interested in the intersection of **technology, science, and sustainability**.  
