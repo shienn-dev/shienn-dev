@@ -49,7 +49,7 @@ I’m a student working at the intersection of **software, robotics, science, an
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=shienn-dev&background=09090B&border=7F1D1D&stroke=7F1D1D&ring=EF4444&fire=EF4444&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=EF4444&sideLabels=FCA5A5&dates=9CA3AF&border_radius=12" alt="GitHub Streak" />
   <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shienn-dev&bg_color=09090B&color=FCA5A5&line=EF4444&point=FFFFFF&area=true&area_color=7F1D1D&border_color=7F1D1D&radius=12&custom_title=Contribution%20Telemetry" width="100%" alt="Contribution Telemetry Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shienn-dev&bg_color=09090B&color=FCA5A5&line=EF4444&point=FFFFFF&area=true&area_color=7F1D1D&border_color=7F1D1D&radius=12&custom_title=Contribution%20Telemetry" width="100%" alt="Contribution Telemetry Graph" />
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="Divider" />
